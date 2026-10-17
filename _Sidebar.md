@@ -1,0 +1,35 @@
+**[Início](Home)**
+
+### Documentação
+- [00 — Índice e guia de leitura](00-index)
+- [RFC-001 — ms-pix-manager: Avaliação e Plano de Implementação](01-rfc-ms-pix-manager)
+- [02 — Requisitos, regras de negócio e cenários (Specification-Driven)](02-requirements-business-rules)
+- [03 — Arquitetura (Hexagonal + C4 + ADRs)](03-architecture)
+- [04 — Modelo de dados (PostgreSQL 16 + Liquibase)](04-data-model)
+- [05 — Contratos de API (REST)](05-api-contracts)
+- [06 — Eventos e mensageria (Kafka + Avro + Schema Registry + Debezium)](06-events-messaging)
+- [07 — Requisitos não funcionais: resiliência, segurança, observabilidade, performance](07-non-functional)
+- [08 — Estratégia de testes (pirâmide completa, Testcontainers)](08-test-strategy)
+- [09 — Pesquisa da documentação oficial do Pix (BCB)](09-bcb-pix-research)
+- [10 — Decisões (fechadas) e pendências](10-decisions-and-open-questions)
+- [11 — Glossário e convenções de nomenclatura (inglês)](11-naming-glossary)
+- [Testes de carga — resultados e como repetir](load-test-results)
+- [Pendências funcionais — o que existe, o que falta e como entregar](pendencias-funcionais)
+- [Verificação dos valores regulatórios (`pix.policy.*`)](regulatory-verification)
+- [Varreduras de segurança — resultados e como repetir](security-scan)
+- [Subida para produção](subida-producao)
+
+### Runbooks
+- [Índice](Runbooks)
+- [App fora do ar / degradação (`PixAppDown`, `PixHighLatencyP95`, `PixErrorRate`, `PixDbPoolSaturated`)](Runbook-app-fora-do-ar)
+- [Backup e recuperação de desastre (DR) — PLANO](Runbook-backup-e-dr)
+- [Dependência indisponível (`PixCircuitBreakerOpen`, `PixKeysStuckPendingDict`, `PixLedgerReservationsStuck`)](Runbook-circuit-breaker-aberto)
+- [Outbox / Debezium atrasado (`PixOutboxSlotLag`, `PixOutboxBacklog`)](Runbook-debezium-slot-lag)
+- [Runbook — MED parado (`PixMedCasesOverdue`) e Pix Automático sem débito (`PixAutomaticAttemptsOverdue`)](Runbook-med-e-pix-automatico)
+- [Mensagem na DLT / lag de consumer (`PixDltMessages`, `PixConsumerLagHigh`, `PixConsumerStuck`)](Runbook-mensagem-na-dlt)
+- [Pagamento preso (`PixPaymentsStuck`)](Runbook-pagamento-preso)
+- [Runbook — Pix agendado não executa (`PixScheduledOccurrencesOverdue`)](Runbook-pix-agendado)
+- [Rotação da chave AES de PII](Runbook-rotacao-de-chave)
+- [Entregas de webhook (`PixWebhookDeliveriesDead`, `PixWebhookDeliveriesOverdue`)](Runbook-webhook-entregas)
+
+[Repositório](https://github.com/rodrigorrd-dev/ms-pix-manager)
